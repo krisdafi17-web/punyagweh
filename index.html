@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Untuk Firra Dafia Ramadani ❤️</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap');
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        body {
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background: linear-gradient(135deg, #ff9a9e 0%, #fecfef 99%, #fecfef 100%);
+            overflow: hidden;
+            text-align: center;
+            position: relative;
+        }
+
+        /* Floating Hearts Background */
+        .bg-hearts {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+            z-index: 0;
+        }
+
+        .bg-hearts div {
+            position: absolute;
+            display: block;
+            width: 20px;
+            height: 20px;
+            background: rgba(255, 255, 255, 0.5);
+            animation: floatUp 10s linear infinite;
+            bottom: -150px;
+            clip-path: polygon(50% 15%, 61% 0, 83% 0, 100% 17%, 100% 41%, 50% 100%, 0 41%, 0 17%, 17% 0, 39% 0);
+        }
+
+        .bg-hearts div:nth-child(1) { left: 25%; width: 30px; height: 30px; animation-delay: 0s; }
+        .bg-hearts div:nth-child(2) { left: 10%; width: 20px; height: 20px; animation-delay: 2s; animation-duration: 12s; }
+        .bg-hearts div:nth-child(3) { left: 70%; width: 40px; height: 40px; animation-delay: 4s; }
+        .bg-hearts div:nth-child(4) { left: 40%; width: 25px; height: 25px; animation-delay: 0s; animation-duration: 18s; }
+        .bg-hearts div:nth-child(5) { left: 65%; width: 20px; height: 20px; animation-delay: 0s; }
+        .bg-hearts div:nth-child(6) { left: 90%; width: 50px; height: 50px; animation-delay: 3s; }
+
+        @keyframes floatUp {
+            0% { transform: translateY(0) rotate(0deg); opacity: 1; }
+            100% { transform: translateY(-1000px) rotate(720deg); opacity: 0; }
+        }
+
+        /* Container for UI */
+        .container {
+            position: relative;
+            z-index: 10;
+            background: rgba(255, 255, 255, 0.85);
+            padding: 40px 30px;
+            border-radius: 20px;
+            box-shadow: 0 15px 35px rgba(255, 105, 135, 0.2);
+            width: 90%;
+            max-width: 450px;
+            transition: all 0.5s ease-in-out;
+        }
+
+        h1 {
+            color: #ff477e;
+            font-size: 1.5rem;
+            margin-bottom: 25px;
+            line-height: 1.4;
+        }
+
+        p {
+            color: #333;
+            font-size: 1.1rem;
+            margin-bottom: 25px;
+            line-height: 1.6;
+        }
+
+        /* Views configuration */
+        .view {
+            display: none;
+            opacity: 0;
+            animation: fadeIn 0.8s forwards;
+        }
+
+        .view.active {
+            display: block;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        /* Buttons */
+        .btn-group {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            position: relative;
+            min-height: 50px;
+        }
+
+        button {
+            border: none;
+            padding: 12px 30px;
+            font-size: 1.1rem;
+            font-weight: bold;
+            color: white;
+            border-radius: 50px;
+            cursor: pointer;
+            outline: none;
+            box-shadow: 0 5px 15px rgba(255, 71, 126, 0.4);
+            white-space: nowrap;
+        }
+
+        .btn-love {
+            background: #ff477e;
+            animation: heartbeat 1.5s infinite;
+            transition: transform 0.2s, background 0.3s;
+        }
+
+        .btn-love:hover { background: #ff2a6d; }
+
+        .btn-normal {
+            background: #ff477e;
+            margin-top: 15px;
+            transition: transform 0.2s, background 0.3s;
+        }
+
+        .btn-normal:hover { background: #ff2a6d; transform: scale(1.05); }
+
+        #btnNo {
+            background: #777;
+            position: relative; /* Posisi awal rapi di dalam kotak */
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+            z-index: 9999; 
+            /* Transisi "ease-out" membuat larinya lebih natural */
+            transition: left 0.3s ease-out, top 0.3s ease-out, background 0.3s;
+        }
+
+        @keyframes heartbeat {
+            0% { transform: scale(1); }
+            15% { transform: scale(1.15); }
+            30% { transform: scale(1); }
+            45% { transform: scale(1.15); }
+            60% { transform: scale(1); }
+            100% { transform: scale(1); }
+        }
+
+        /* Video styling */
+        video {
+            width: 100%;
+            max-width: 280px; 
+            border-radius: 15px;
+            margin: 0 auto 20px auto; 
+            display: block;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+
+        /* Mobile adjustment ekstra */
+        @media (max-width: 480px) {
+            .container { padding: 30px 20px; }
+            h1 { font-size: 1.3rem; margin-bottom: 20px; }
+            p { font-size: 1rem; }
+            button { font-size: 1rem; padding: 10px 25px; }
+            video { max-width: 250px; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Background animasi -->
+    <div class="bg-hearts">
+        <div></div><div></div><div></div><div></div><div></div><div></div>
+    </div>
+
+    <div class="container">
+
+        <!-- Tampilan 1: Pertanyaan -->
+        <div id="view1" class="view active">
+            <h1>Apakah kamu mencintai ku Firra Dafia Ramadani? ❤️</h1>
+            <div class="btn-group">
+                <button id="btnYes" class="btn-love" onclick="nextView(2)">Yes ❤️</button>
+                <!-- Inline onclick dihapus, digantikan sepenuhnya di dalam Script agar anti-bug -->
+                <button id="btnNo" class="btn-love" style="background:#888;">No 💔</button>
+            </div>
+        </div>
+
+        <!-- Tampilan 2: Asik Jadian -->
+        <div id="view2" class="view">
+            <h1>Asik kita udah jadian aja nih 🎉</h1>
+            <p>Makasih ya udah nerima aku piroott 🥰, tapi kalo kamu selingkuh dari aku, aku sumpahin mandul! 😤🔪</p>
+            <button class="btn-normal" onclick="nextView(3)">Selanjutnya ➡️</button>
+        </div>
+
+        <!-- Tampilan 3: Video -->
+        <div id="view3" class="view">
+            <!-- Jangan lupa ganti nama file video di bawah ini ya -->
+            <video id="videoKita" controls>
+                <source src="video-kita.mp4" type="video/mp4">
+                Browser kamu tidak mendukung pemutar video.
+            </video>
+            <br>
+            <button class="btn-normal" onclick="nextView(4)">Selesai ✅</button>
+        </div>
+
+        <!-- Tampilan 4: Penutup -->
+        <div id="view4" class="view">
+            <h1>Semoga kita awet terus ya bub! ❤️</h1>
+            <p>Semangat terus harinya! 🌸✨</p>
+        </div>
+
+    </div>
+
+    <script>
+        // --- LOGIKA PERPINDAHAN HALAMAN ---
+        function nextView(viewNumber) {
+            document.querySelectorAll('.view').forEach(view => {
+                view.classList.remove('active');
+            });
+            document.getElementById('view' + viewNumber).classList.add('active');
+
+            // Hapus tombol NO secara permanen begitu masuk halaman 2
+            if (viewNumber !== 1) {
+                document.getElementById('btnNo').style.display = 'none';
+            }
+
+            if (viewNumber === 3) {
+                document.getElementById('videoKita').play();
+            }
+            if (viewNumber === 4) {
+                document.getElementById('videoKita').pause();
+            }
+        }
+
+
+        // --- LOGIKA TOMBOL NO MENGHINDAR ---
+        const btnNo = document.getElementById('btnNo');
+
+        // Antisipasi ketika diklik (Mouse / Tap biasa)
+        btnNo.addEventListener('click', function(e) {
+            e.preventDefault();
+            moveNoButton();
+        });
+
+        // Antisipasi sensitivitas sentuhan awal di HP (Biar lebih responsif)
+        btnNo.addEventListener('touchstart', function(e) {
+            e.preventDefault(); 
+            moveNoButton();
+        }, { passive: false });
+
+        function moveNoButton() {
+            const container = document.querySelector('.container');
+
+            // KUNCI PERBAIKAN BUG TERPENTAL: 
+            // Kita pindahkan tombol ke luar dari struktur "container" dan masukkan ke "body" secara rahasia.
+            // Ini membuat sistem menghitung pixel murni dari ukuran layar HP, bukan dari ukuran animasi kotak.
+            if (btnNo.parentElement !== document.body) {
+                document.body.appendChild(btnNo);
+                btnNo.style.position = 'fixed'; // Berubah jadi fixed setelah dicabut
+                btnNo.style.margin = '0'; // Hilangkan margin bawaan
+            }
+
+            // Dapatkan ukuran layar dan tombol
+            const windowWidth = window.innerWidth;
+            const windowHeight = window.innerHeight;
+            const btnWidth = btnNo.offsetWidth;
+            const btnHeight = btnNo.offsetHeight;
+            
+            // Dapatkan posisi kotak putih tengah
+            const rect = container.getBoundingClientRect();
+            
+            let randomX, randomY;
+            let isValid = false;
+            let attempts = 0; // Failsafe
+
+            // Mencari tempat pendaratan baru secara acak
+            while (!isValid && attempts < 100) {
+                // Jarak aman 20px dari tepi layar agar tidak nabrak pinggiran HP
+                randomX = 20 + Math.random() * (windowWidth - btnWidth - 40);
+                randomY = 20 + Math.random() * (windowHeight - btnHeight - 40);
+
+                // Pastikan koordinat yang didapat TIDAK menimpa kotak putih di tengah
+                if (
+                    randomX + btnWidth < rect.left - 15 || 
+                    randomX > rect.right + 15 ||           
+                    randomY + btnHeight < rect.top - 15 || 
+                    randomY > rect.bottom + 15             
+                ) {
+                    isValid = true; // Koordinat aman!
+                }
+                attempts++;
+            }
+
+            // Jika dipaksa di layar yg amat sangat kecil dan semua titik kena kotak putih, lompat acak saja!
+            if (attempts >= 100) {
+                randomX = 20 + Math.random() * (windowWidth - btnWidth - 40);
+                randomY = 20 + Math.random() * (windowHeight - btnHeight - 40);
+            }
+
+            // Terbangkan ke koordinat yang baru
+            btnNo.style.left = randomX + 'px';
+            btnNo.style.top = randomY + 'px';
+        }
+    </script>
+</body>
+</html>
